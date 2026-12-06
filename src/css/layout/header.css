@@ -112,7 +112,7 @@ letter-spacing: 0%;
  border-radius: 36px;
     }
 }
-.header-cointeiner{
+.header-conteiner{
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -141,4 +141,118 @@ letter-spacing: 0%;
     border: none;
     background-color: transparent;
     
+}
+.header-busket-icon{
+    fill: none;
+    stroke: black;
+
+}
+.header-busket-icon:hover{
+    stroke: #9BB537;
+    cursor: pointer;
+
+}
+@media screen and (min-width:770px){
+    .header{
+        padding-top: 28px;
+ }
+ .header-burger-menu{
+    display: none;
+
+ }
+ .header-modal{
+    display: none;
+
+ }
+
+}
+@media screen and (min-width: 1280px) {
+  .header {
+    padding-top: 40px;
+  }
+}
+
+.logo {
+  color: var(--dark-text);
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.72px;
+}
+
+.header-logo-span {
+  color:#9BB537;
+}
+
+.header-block-order {
+  display: flex;
+  align-items: center;
+
+  gap: 24px;
+}
+
+.switch {
+  position: relative;
+
+  width: 46px;
+  height: 20px;
+  border-radius: 50%;
+
+  background-color: transparent;
+  box-shadow: 7px 5px 15px 0px rgba(160, 158, 160, 0.6);
+}
+
+.switch input {
+  display: none;
+}
+
+.header-check {
+  position: absolute;
+  display: inline-block;
+  cursor: pointer;
+  width: 46px;
+
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #cecdcd;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+.header-check:before {
+  position: absolute;
+  content: '';
+  height: 19px;
+  width: 19px;
+  left: 0.5px;
+  bottom: 0.5px;
+  background-color: var(--theme-light);
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+
+input:checked + .header-check {
+  background-color: var(--accent-color);
+}
+
+input:focus + .header-check {
+  box-shadow: 0 0 1px var(--accent-color);
+}
+
+input:checked + .header-check:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+.header-check.round {
+  border-radius: 34px;
+}
+
+.header-check.round:before {
+  border-radius: 50%;
 }
